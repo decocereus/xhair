@@ -1,0 +1,9 @@
+node_modules/
+.expo/
+dist/
+tmp/
+.DS_Store
+
+apps/*/node_modules/
+apps/*/.expo/
+apps/*/dist/
